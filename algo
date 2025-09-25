@@ -1,0 +1,26 @@
+Début
+    longueur ← 0
+    mots ← 1        // au moins 1 mot s'il y a un caractère avant le point
+    voyelles ← 0
+
+    Répéter
+        Lire c        // lire un caractère
+        longueur ← longueur + 1
+
+        // Vérifier si c est une voyelle
+        Si c = 'a' ou c = 'e' ou c = 'i' ou c = 'o' ou c = 'u' 
+           ou c = 'A' ou c = 'E' ou c = 'I' ou c = 'O' ou c = 'U' Alors
+            voyelles ← voyelles + 1
+        FinSi
+
+        // Vérifier les espaces pour compter les mots
+        Si c = ' ' Alors
+            mots ← mots + 1
+        FinSi
+
+    Jusqu'à ce que c = '.'
+
+    Afficher "Longueur de la phrase : ", longueur
+    Afficher "Nombre de mots : ", mots
+    Afficher "Nombre de voyelles : ", voyelles
+Fin
